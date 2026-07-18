@@ -1,0 +1,182 @@
+/* ============================================================
+   DESIGN TOKENS — Dr. Abbas
+   "Obsidian & Gold" — The private black-card clinic aesthetic
+   ============================================================ */
+
+:root {
+  /* ══ Color Palette: DARK (Default) ══
+     Think: A private surgical suite at midnight.
+     Black marble floors. Gold instruments. Dead silence. */
+
+  --color-bg-primary:    #08080A;   /* Obsidian Black */
+  --color-bg-secondary:  #0E0E11;   /* Elevated Black */
+  --color-bg-tertiary:   #141418;   /* Card Black */
+  --color-surface:       #111115;   /* Glass Surface */
+  --color-surface-hover: #191920;   /* Hover Surface */
+  --color-surface-active:#1F1F28;   /* Active Surface */
+
+  --color-text-primary:   #F5F0E8;  /* Warm White — not clinical */
+  --color-text-secondary: #B8B0A4;  /* Warm Silver */
+  --color-text-muted:     #6A6460;  /* Graphite Mist */
+  --color-text-inverse:   #08080A;  /* Obsidian */
+
+  --color-gold:           #C9A96E;  /* 24K Muted Gold */
+  --color-gold-bright:    #E2C080;  /* Highlighted Gold */
+  --color-gold-dim:       #8A7250;  /* Darkened Gold */
+  --color-gold-glow:      rgba(201, 169, 110, 0.12); /* Gold ambient */
+
+  --color-accent-primary: #C9A96E;  /* Gold — Primary CTA */
+  --color-accent-hover:   #E2C080;  /* Gold Bright */
+
+  --color-border:         rgba(201, 169, 110, 0.08);  /* Gold hairline */
+  --color-border-hover:   rgba(201, 169, 110, 0.18);  /* Gold hovered */
+  --color-border-focus:   rgba(201, 169, 110, 0.35);  /* Gold focused */
+  --color-border-subtle:  rgba(245, 240, 232, 0.05);  /* Subtle white line */
+
+  --shadow-sm:    0 1px 2px rgba(0, 0, 0, 0.4),
+                  0 0 0 1px rgba(201, 169, 110, 0.04);
+  --shadow-md:    0 4px 16px rgba(0, 0, 0, 0.5),
+                  0 0 0 1px rgba(201, 169, 110, 0.06);
+  --shadow-lg:    0 8px 32px rgba(0, 0, 0, 0.6),
+                  0 0 32px rgba(201, 169, 110, 0.04);
+  --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.7),
+                  0 0 48px rgba(201, 169, 110, 0.08);
+  --shadow-gold:  0 0 40px rgba(201, 169, 110, 0.15);
+  --shadow-card:  0 1px 0 rgba(201, 169, 110, 0.1) inset,
+                  0 0 0 1px rgba(201, 169, 110, 0.06),
+                  0 8px 32px rgba(0, 0, 0, 0.4);
+
+  /* ── Blur / Glass ── */
+  --blur-sm: 8px;
+  --blur-md: 16px;
+  --blur-lg: 32px;
+
+  /* ── Radius — Structural, not playful ── */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-input: 10px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-2xl:  32px;
+  --radius-full: 9999px;
+
+  /* ── Typography ── */
+  --font-serif:  'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans:   'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: 'Noto Naskh Arabic', 'Scheherazade New', 'Traditional Arabic', serif;
+
+  --text-xs:   0.6875rem;  /* 11px */
+  --text-sm:   0.8125rem;  /* 13px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  2rem;       /* 32px */
+  --text-4xl:  2.75rem;    /* 44px */
+  --text-5xl:  3.75rem;    /* 60px */
+  --text-6xl:  5rem;       /* 80px */
+  --text-7xl:  6.5rem;     /* 104px */
+
+  --leading-none:    1;
+  --leading-tight:   1.1;
+  --leading-snug:    1.25;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.75;
+  --leading-arabic:  1.9;  /* Arabic needs more vertical space */
+
+  --tracking-tightest: -0.04em;
+  --tracking-tight:    -0.02em;
+  --tracking-normal:    0;
+  --tracking-wide:      0.08em;
+  --tracking-wider:     0.14em;
+
+  /* ── Spacing (8px base) ── */
+  --space-1:  0.5rem;   /* 8px */
+  --space-2:  1rem;     /* 16px */
+  --space-3:  1.5rem;   /* 24px */
+  --space-4:  2rem;     /* 32px */
+  --space-5:  2.5rem;   /* 40px */
+  --space-6:  3rem;     /* 48px */
+  --space-8:  4rem;     /* 64px */
+  --space-10: 5rem;     /* 80px */
+  --space-12: 6rem;     /* 96px */
+  --space-16: 8rem;     /* 128px */
+  --space-20: 10rem;    /* 160px */
+
+  /* ── Layout ── */
+  --content-max:      1280px;
+  --reading-max:      680px;
+  --padding-desktop:  96px;
+  --padding-tablet:   48px;
+  --padding-mobile:   24px;
+
+  /* ── Transitions ── */
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-gold:      cubic-bezier(0.22, 0.68, 0, 1.2); /* Slight spring for gold elements */
+
+  --duration-micro:  100ms;
+  --duration-fast:   200ms;
+  --duration-hover:  300ms;
+  --duration-medium: 450ms;
+  --duration-card:   550ms;
+  --duration-slow:   800ms;
+  --duration-reveal: 1000ms;
+  --duration-theme:  700ms;
+
+  /* ── Z-Index ── */
+  --z-behind:  -1;
+  --z-base:     0;
+  --z-elevated: 10;
+  --z-sticky:   100;
+  --z-nav:      500;
+  --z-overlay:  900;
+  --z-loader:   1000;
+
+  /* ── Navigation ── */
+  --nav-height:         80px;
+  --nav-height-scrolled: 64px;
+}
+
+/* ══ Light Theme Override ══
+   Think: Crisp white paper. Navy ink. A Michelin-star menu. */
+[data-theme="light"] {
+  --color-bg-primary:    #FAFAFA;
+  --color-bg-secondary:  #F3F3F5;
+  --color-bg-tertiary:   #FFFFFF;
+  --color-surface:       #FFFFFF;
+  --color-surface-hover: #F5F5F7;
+  --color-surface-active:#EDEDE9;
+
+  --color-text-primary:   #0A0A0C;
+  --color-text-secondary: #3C3C44;
+  --color-text-muted:     #8A8A94;
+  --color-text-inverse:   #FAFAFA;
+
+  --color-gold:           #A07840;
+  --color-gold-bright:    #B88D50;
+  --color-gold-dim:       #7A5C2C;
+  --color-gold-glow:      rgba(160, 120, 64, 0.10);
+
+  --color-accent-primary: #A07840;
+  --color-accent-hover:   #B88D50;
+
+  --color-border:         rgba(10, 10, 12, 0.08);
+  --color-border-hover:   rgba(10, 10, 12, 0.15);
+  --color-border-focus:   rgba(160, 120, 64, 0.3);
+  --color-border-subtle:  rgba(10, 10, 12, 0.04);
+
+  --shadow-sm:    0 1px 3px rgba(0, 0, 0, 0.06),
+                  0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md:    0 4px 12px rgba(0, 0, 0, 0.08),
+                  0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg:    0 8px 24px rgba(0, 0, 0, 0.10),
+                  0 4px 8px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.12),
+                  0 8px 16px rgba(0, 0, 0, 0.06);
+  --shadow-gold:  0 0 30px rgba(160, 120, 64, 0.12);
+  --shadow-card:  0 1px 0 rgba(0, 0, 0, 0.04) inset,
+                  0 0 0 1px rgba(0, 0, 0, 0.06),
+                  0 4px 16px rgba(0, 0, 0, 0.06);
+}
